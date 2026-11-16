@@ -7,6 +7,9 @@
   <img alt="license" src="https://img.shields.io/badge/license-MIT-263146?style=flat-square">
 </p>
 
+> 🎬 **视频介绍（B 站，3:47）**：[鱼的脑白金：视频插件 + QQ 空间插件](https://www.bilibili.com/video/BV1M7WB6UEXH/)
+> —— 本插件在视频后半段有演示。
+
 **English** · [中文文档](#中文文档)
 
 > **A safety-gated MCP server for QQ Zone (QQ空间).** Read posts, like, comment (including nested
